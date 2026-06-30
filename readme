@@ -1,0 +1,49 @@
+# 🏦 Sistema Bancário Web
+
+Este projeto consiste em uma aplicação web simples desenvolvida utilizando **HTML, CSS e JavaScript**, com o objetivo de simular um sistema bancário para gerenciamento de contas de **Pessoa Física (PF)** e **Pessoa Jurídica (PJ)**.
+
+Os dados são armazenados no navegador utilizando o **LocalStorage**, permitindo que as informações permaneçam salvas mesmo após atualizar a página.
+
+
+# Funcionalidades
+
+- Cadastro de contas PF e PJ;
+- Depósito;
+- Saque;
+- Transferência entre contas;
+- Consulta de saldo;
+- Histórico de movimentações (Extrato);
+- Armazenamento dos dados no LocalStorage.
+
+
+## 🛠️ Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- LocalStorage
+
+
+ 📁 Estrutura do projeto
+
+```
+SistemaBancarioV2/
+│
+├── index.html
+├── css/
+│   └── style.css
+└── js/
+    └── app.js
+```
+
+
+ Como executar
+
+1. Faça o download ou clone este repositório.
+2. Abra a pasta do projeto no Visual Studio Code.
+3. Execute o arquivo **index.html** em qualquer navegador.
+
+
+ Autor
+
+Projeto desenvolvido para fins acadêmicos na disciplina de Desenvolvimento Web.
